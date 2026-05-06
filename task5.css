@@ -1,0 +1,191 @@
+body{
+    margin:0;
+    padding:0;
+    background-size:cover;
+    height:1080px;
+}
+h3
+{
+    color:#2d6a4f
+
+}
+h2
+{
+    color:orange;
+    font-size: 30px;
+    font-family:Arial, Helvetica, sans-serif;
+    background-image: url(https://raiflora.com.ua/image/catalog/news/yaki-kvity-dovho-stoyat/kvity-jaki-dovgo-stojat-u-vazi.webp);
+    background-size:cover;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width:900px;
+    height:300px;
+    border-radius: 30px;
+}
+.card
+{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 4px 15px rgba(0,0,0,.12);
+    color:rgb(229, 130, 130);
+}
+
+img
+{
+    width:50%;
+    border-radius:14px;
+    margin-bottom:20px;
+}
+
+li
+{
+    margin:6px;
+    border-color:rgb(229, 130, 130);
+    font-size: 20px;
+}
+.box
+{
+     max-width:900px;
+    margin:auto;
+    background:rgba(250, 250, 250, 0.897);
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 4px 15px rgba(0,0,0,.12);
+    color:rgb(229, 130, 130);
+}
+.box h2
+{
+    color: orange;
+    margin:0;
+    font-size: 40px;
+    font-family:Arial, Helvetica, sans-serif;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(https://img.ukr.bio/data/articles/av/10455.jpg);
+    background-size:cover;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    position:relative;
+    width:900px;
+    height:300px;
+    border-radius: 30px;
+}
+.row li
+{
+    color:black;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.bg1 
+{
+    font-family:'Times New Roman', Times, serif; 
+    margin:0;
+    padding:20px;
+    background-size:cover;
+    height:100%;
+    background-image:url(https://wallscloud.net/img/resize/1920/1080/MM/2016-11-28-%D0%97%D0%B0%D0%BA%D0%B0%D1%82%2C_%D0%BC%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D0%B5%2C_%D0%BF%D0%BE%D0%BB%D0%B5%2C_%D1%86%D0%B2%D0%B5%D1%82%D1%8B%2C_%D0%BC%D0%B0%D0%BA%2C_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg);
+}
+
+.wrap h2
+{
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(https://hyperhost.ua/info/storage/uploads/2018/10/Google-min.png);
+    background-position:center;
+    background-size:contain;
+    background-repeat:no-repeat;
+    color:yellow;
+    font-weight: 1000;
+    max-width: 900px;
+    margin: 0 auto;
+}
+ .wrap
+ {
+    max-width:1400px;
+    margin:auto;
+    background:rgba(255, 255, 255, 0.897);
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 4px 15px rgba(0,0,0,.12);
+    
+}
+.wrap dt
+{
+    font-size:30px;
+    color:black;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:25px;
+}
+.wrap dd
+{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:18px;
+    color:black;
+}
+.wrap img
+{
+    height: 80px;
+    width: 80px;
+}
+dt img {
+    vertical-align: middle;
+    margin-left: 30px;
+}
+.bg2
+{
+    background-image:url(https://wallpapercat.com/w/full/2/7/7/41442-3840x2160-desktop-4k-google-background.jpg);
+    font-family:'Times New Roman', Times, serif; 
+    margin:0;
+    padding:20px;
+    background-size:cover;
+    max-height:1080px;
+}
+.frame
+{
+    max-width:1000px;
+    margin:20px;
+    background:rgba(73, 71, 71, 0.897);
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 4px 15px rgb(44, 43, 43);
+    color:lightgreen;
+}
+
+.list
+{
+    max-width:1100px;
+    margin:25px;
+    background:rgba(189, 183, 183, 0.897);
+    padding:15px;
+    border-radius:25px;
+    box-shadow:0 6px 15px rgba(189, 183, 183, 0.897);
+    display:flex;
+    gap:20px; 
+}
+.list h1
+{
+    font-size: 25px;
+    text-align:center;
+}
+.left {
+    flex: 2; 
+}
+
+.right {
+    flex: 1; 
+    background-color:rgba(255, 255, 255, 0.897);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spinning-png {
+  animation: spin 5s linear infinite;
+}
